@@ -1,0 +1,9 @@
+{
+  "name": "must-pharmacy-lecture-summarizer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "صيدلية MUST - ملخّص المحاضرات الطبية بالعامي المصري",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
